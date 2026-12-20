@@ -96,6 +96,8 @@ Here are some projects that demonstrate my technical skills, engineering knowled
 
 ### CacheScope
 
+**[CacheScope](https://github.com/stephen-anaba/CacheScope)**
+
 CacheScope is an interactive CPU cache simulation and visualization platform designed to make computer memory hierarchy concepts easier to understand.
 
 ### Technologies:
