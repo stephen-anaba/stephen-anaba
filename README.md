@@ -124,6 +124,8 @@ CacheScope is an interactive CPU cache simulation and visualization platform des
 
 ### MealEngine
 
+**[MealEngine](https://github.com/stephen-anaba/MealEngine)**
+
 MealEngine is an iOS app with optimized meal recommendations that help the user meet their dietary goals before (not after) meals are consumed. The functionalities include user settings, food search, smart recommendations, meal logging, and nutrition tracking. 
 
 #### My Contributions
@@ -152,6 +154,8 @@ MealEngine is an iOS app with optimized meal recommendations that help the user 
 
 ### Grid-based Pathfinder Agent
 
+**[Grid-based Pathfinder](https://github.com/stephen-anaba/Grid-based_Pathfinder_Agent)**
+
 This project solves the problem of finding the shortest collision-free route between two points in a grid-based environment using an efficient and systematic search algorithm. 
 
 ### Technologies:
@@ -167,6 +171,9 @@ This project solves the problem of finding the shortest collision-free route bet
 ## Project 4
 
 ### Leftover Food Tracker
+
+**[Leftover Food Tracker](https://github.com/stephen-anaba/leftover-food-tracker)**
+
 This project demonstrates full-stack software engineering systems programming and multi-language integration. It is designed to minimize food waste by matching user inventory to recipes. My contribution to this project was to design and implement all the backend user-defined classes in the domain layer.
 
 ### Technologies:
